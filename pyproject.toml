@@ -1,0 +1,10 @@
+[project]
+name = "carrera"
+version = "0.0.1"
+requires-python = "==3.13.*"
+dependencies = [
+    "carreralib",
+]
+
+[tool.uv.sources]
+carreralib = { git = "https://github.com/tkem/carreralib", rev = "241bbe89d8a304ba1207449f237bf29d7484ebc3" }
